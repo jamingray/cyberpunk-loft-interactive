@@ -1,0 +1,21 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Raw Blender source files & uncompressed intermediate 2K bake PNGs
+# (The Draco-compressed runtime model lives in public/models/cyberpunk_loft.glb)
+blender/*.blend
+blender/*.blend1
+blender/textures/
